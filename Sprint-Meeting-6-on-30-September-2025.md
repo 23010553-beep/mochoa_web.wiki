@@ -93,3 +93,5 @@ Laravel cung cấp hàm validate() trong controller để kiểm tra dữ liệu
     return redirect()->route('flowers.index')->with('success', 'Thêm hoa thành công!');
 }
 ```
+# Demo
+![alt](url)<img width="1920" height="1080" alt="090fd1760e20d740601ef085e12ab3ee 2" src="https://github.com/user-attachments/assets/005c6922-526b-49db-882d-aae06fc0544f" />
