@@ -33,15 +33,19 @@ Ví dụ thực tế: Laravel được dùng để phát triển các website b�
 Bước 1: Cài Composer Truy cập ⁦[https://getcomposer.org⁩](https://getcomposer.org%E2%81%A9) và cài đặt theo hướng dẫn cho hệ điều hành của bạn. Kiểm tra:
 
 ```composer -v```
+
 Bước 2: Tạo project Laravel mới
 
 ```composer create-project laravel/laravel myapp```
+
 Bước 3: Di chuyển vào thư mục dự án
 
 ```cd myapp```
+
 Bước 4: Chạy ứng dụng
 
 ```php artisan serve```
+
 Kết quả
 
 3.Công cụ hỗ trợ -Visual Studio Code: soạn thảo code. -XAMPP / Laragon: hỗ trợ server và MySQL. -Postman: kiểm thử API. -GitHub: quản lý phiên bản mã nguồn.
