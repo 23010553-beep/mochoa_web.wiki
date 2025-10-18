@@ -4,7 +4,16 @@
 
 Laravel là một framework PHP mã nguồn mở được thiết kế để giúp việc phát triển ứng dụng web trở nên nhanh chóng, dễ bảo trì và linh hoạt.
 Nó tuân theo mô hình MVC (Model – View – Controller), giúp tách biệt rõ ràng giữa xử lý dữ liệu, giao diện và logic điều khiển.
-Ưu điểm chính của Laravel: ✅ Cú pháp rõ ràng, dễ đọc, dễ học. ✅ Tích hợp nhiều tính năng mạnh như: Routing, Authentication, Eloquent ORM, Blade Template Engine. ✅ Có hệ thống migration giúp quản lý cơ sở dữ liệu dễ dàng. ✅ Cộng đồng lớn và nhiều tài liệu hỗ trợ.
+
+Ưu điểm chính của Laravel:
+
+ ✅ Cú pháp rõ ràng, dễ đọc, dễ học. 
+
+ ✅ Tích hợp nhiều tính năng mạnh như: Routing, Authentication, Eloquent ORM, Blade Template Engine.
+
+ ✅ Có hệ thống migration giúp quản lý cơ sở dữ liệu dễ dàng.
+
+ ✅ Cộng đồng lớn và nhiều tài liệu hỗ trợ.
 
 Ví dụ thực tế: Laravel được dùng để phát triển các website bán hàng, hệ thống quản trị nội dung, API cho mobile app, hoặc các hệ thống nội bộ doanh nghiệp.
 
