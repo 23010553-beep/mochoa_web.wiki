@@ -71,10 +71,10 @@ Route::get('/categories', [CategoryController::class, 'index']);
 
 1.Mô tả
 
-API Controller là nơi xử lý logic của API — tiếp nhận request, truy vấn dữ liệu và trả kết quả JSON.
+* API Controller là nơi xử lý logic của API — tiếp nhận request, truy vấn dữ liệu và trả kết quả JSON.
 Trong dự án Shop Bán Hoa, ta có:
-Api\FlowerController
-Api\CategoryController
+* Api\FlowerController
+* Api\CategoryController
 
 2.Code
 
